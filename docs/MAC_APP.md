@@ -35,8 +35,8 @@ Building requires a Mac with Apple Silicon.
 
 **Build:**
 ```bash
-git clone https://github.com/datamauriciovaldez/jabote_books.git
-cd jabote_books
+git clone https://github.com/datamauriciovaldez/local-audiobook-maker.git
+cd local-audiobook-maker
 ./tools/mac/build_app.sh
 ```
 Output is written to `dist/mac/`: the `.dmg`, its `.sha256`, `selftest.txt` and the `sources/` folder.
@@ -127,8 +127,8 @@ La construcción requiere un Mac con Apple Silicon.
 
 **Construcción:**
 ```bash
-git clone https://github.com/datamauriciovaldez/jabote_books.git
-cd jabote_books
+git clone https://github.com/datamauriciovaldez/local-audiobook-maker.git
+cd local-audiobook-maker
 ./tools/mac/build_app.sh
 ```
 El resultado se escribe en `dist/mac/`: el `.dmg`, su `.sha256`, `selftest.txt` y la carpeta `sources/`.

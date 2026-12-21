@@ -81,14 +81,14 @@ ENGLISH
 2. On first launch, macOS states that it cannot verify the application is free of malicious software (it is not
    signed with a paid developer certificate). To open it: System Settings > Privacy & Security > scroll to the
    message about "AudioLibro Libre" > "Open Anyway". This is needed only once.
-3. The user's book never leaves the Mac. More information: https://github.com/datamauriciovaldez/jabote_books
+3. The user's book never leaves the Mac. More information: https://github.com/datamauriciovaldez/local-audiobook-maker
 
 ESPAÑOL
 1. Arrastre "AudioLibro Libre" a la carpeta Aplicaciones.
 2. En el primer inicio, macOS indica que no puede comprobar que la aplicación esté libre de software malicioso (no
    está firmada con un certificado de desarrollador de pago). Para abrirla: Ajustes del Sistema > Privacidad y
    seguridad > desplácese hasta el mensaje sobre "AudioLibro Libre" > "Abrir igualmente". Solo es necesario una vez.
-3. El libro del usuario nunca sale del Mac. Más información: https://github.com/datamauriciovaldez/jabote_books
+3. El libro del usuario nunca sale del Mac. Más información: https://github.com/datamauriciovaldez/local-audiobook-maker
 TXT
 DMG="$DIST/AudioLibroLibre-$VER-arm64.dmg"; rm -f "$DMG"
 hdiutil create -volname "AudioLibro Libre" -srcfolder "$STAGE" -ov -format UDZO "$DMG" >/dev/null
